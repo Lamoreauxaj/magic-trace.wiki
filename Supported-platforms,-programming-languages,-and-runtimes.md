@@ -1,3 +1,7 @@
+## Supported operating systems
+
+Magic-trace only supports Linux. It relies on [perf](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace), which is linux specific. We do not think this is a fundamental limitation of magic-trace, and would welcome patches to support other operating systems.
+
 ## Recent Intel CPU
 
 Magic-trace relies on [Intel Processor Trace](https://man7.org/linux/man-pages/man1/perf-intel-pt.1.html), which only really starts to be functional on relatively recent Intel CPUs. That means *it doesn't support ARM*, and *it doesn't support AMD*. There are known bugs on Broadwell, and we didn't bother trying anything older than that.
