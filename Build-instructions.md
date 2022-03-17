@@ -1,4 +1,4 @@
-Magic-trace is written in OCaml. It uses opam as its package manager, and dune as its build system.
+Magic-trace is written in [OCaml](https://ocaml.org/). It uses [opam](https://opam.ocaml.org/doc/Install.html) as its package manager, and [dune](https://dune.build/) as its build system.
 
 1. Install opam
 `bash -c "sh <(curl -fsSL https://raw.githubusercontent.com/ocaml/opam/master/shell/install.sh)"`
