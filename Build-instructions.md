@@ -16,3 +16,5 @@ Magic-trace is written in [OCaml](https://ocaml.org/). It uses [opam](https://op
 `dune build`
 
 6. Run it `_build/default/bin/magic_trace_bin.exe -help`
+
+7. See [these instructions](https://ocaml.org/learn/tutorials/up_and_running.html#Editor-support-for-OCaml) on setting up basic editor support.
