@@ -12,5 +12,7 @@ Magic-trace is written in OCaml. It uses opam as its package manager, and dune a
 4. Install dependencies
 `opam install ./magic-trace.opam --deps-only`
 
-5. build
+5. Build it
 `dune build`
+
+6. Run it `_build/default/bin/magic_trace_bin.exe -help`
