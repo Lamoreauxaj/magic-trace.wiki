@@ -17,6 +17,6 @@ In general, that means "anything at least as recent as [Skylake](https://en.wiki
 * OCaml
 * C
 * C++
-* Python, but magic-trace will only decode the C call frames.
+* Python, but magic-trace will only decode C frames.
 
 We want to eventually support everything under the sun. Community contributions which expand this list will be welcomed with open arms.
