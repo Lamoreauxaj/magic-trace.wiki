@@ -18,6 +18,8 @@ In general, that means "anything at least as recent as [Skylake](https://en.wiki
 * C
 * C++
 * Rust
-* Python, but magic-trace will only decode C frames.
+* Python, but magic-trace will only decode C frames
+
+**Exceptions are not currently supported**, but support (at least for some runtimes) is planned. Currently, an exception occurring within a trace is likely to totally confuse the trace viewer. 
 
 We want to eventually support everything under the sun. Community contributions which expand this list will be welcomed with open arms.
