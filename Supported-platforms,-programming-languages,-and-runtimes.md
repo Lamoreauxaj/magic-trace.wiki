@@ -30,7 +30,7 @@ In general, that means "anything at least as recent as Skylake". We regularly te
 
 We want to eventually support everything under the sun. Community contributions which expand this list will be welcomed with open arms.
 
-## Supported virtualization
+## Supported virtualization environments
 
 If your workload is virtualized, the host must be running [KVM](https://www.linux-kvm.org/page/Main_Page) with kernel version 5.0+.
 
