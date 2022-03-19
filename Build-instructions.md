@@ -12,8 +12,8 @@ Magic-trace is written in [OCaml](https://ocaml.org/). It uses [opam](https://op
 4. Install dependencies
 `opam install ./magic-trace.opam --deps-only; opam install ocamlformat`
 
-5. Build it, and autoformat it
-`dune build && dune build @fmt --auto-promote`
+5. Build, test, and autoformat it
+`dune build @default @runtest @fmt --auto-promote`
 
 6. Run it `_build/default/bin/magic_trace_bin.exe -help`
 
