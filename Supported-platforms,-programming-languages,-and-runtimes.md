@@ -38,4 +38,4 @@ We're not sure if any of this stuff works in any public cloud. If you find a pub
 
 ## Supported perf versions
 
-You need a relatively recent version of the perf userspace tools. The precise versions required depend on the features you want to use. We will document the exact constraints more precisely soon.
+You need a relatively recent version of the perf userspace tools. The required version depends on the features you want to use. We will document the exact constraints more precisely soon.
