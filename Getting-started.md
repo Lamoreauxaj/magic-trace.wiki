@@ -11,7 +11,7 @@ This page aims to get you to your first trace ASAP.
 
 1. [Here](https://raw.githubusercontent.com/janestreet/magic-trace/master/demo/demo.c)'s a sample C program to try out. Download that, build it with `gcc -gdwarf-4 demo.c -o demo`, then leave it running `./demo`.
 
-1. Run `./magic-trace attach -pid $(pidof demo) -output trace`. When you see the message that it's successfully attached, wait a couple seconds and control-C magic-trace. It will output a file called "trace" in your working directory.
+1. Run `magic-trace attach -pid $(pidof demo) -output trace`. When you see the message that it's successfully attached, wait a couple seconds and control-C magic-trace. It will output a file called "trace" in your working directory.
 
 1. Open [Perfetto](https://ui.perfetto.dev/), click "Open Trace File" in the top-left-hand and give it the trace file generated in the previous step.
 
