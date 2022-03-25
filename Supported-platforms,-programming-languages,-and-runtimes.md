@@ -2,7 +2,7 @@
 
 magic-trace only supports Linux. It relies on [perf](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace), which is Linux specific. We do not think this is a fundamental limitation of magic-trace, and would welcome patches to support other operating systems.
 
-Run `cat /proc/cpuinfo | fgrep intel_pt` to check if your machine and kernel have at least some support for Intel PT.
+Run `grep intel_pt /proc/cpuinfo` to check if your machine and kernel have at least some support for Intel PT.
 
 ## Supported CPUs
 
