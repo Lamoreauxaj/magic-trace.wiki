@@ -16,7 +16,7 @@ This page aims to get you to your first trace ASAP.
 1. Open [Perfetto](https://ui.perfetto.dev/), click "Open Trace File" in the top-left-hand and give it the trace file generated in the previous step.
 
 1. Once it's loaded, expand the trace by clicking the two little arrows in the main trace area.
-![](https://user-images.githubusercontent.com/128969/160144161-7c5770af-7ab2-4df8-b180-5180f3840b1b.png)
+![](https://user-images.githubusercontent.com/128969/160213103-7c5d9b07-793c-43f1-9fe1-d56ded1c98e5.png)
 
 1. That should have expanded into a trace. Your screen should now look something like this:
 ![](https://user-images.githubusercontent.com/128969/160200722-aac49645-e0cc-4ebf-a149-e0c04c2f23d0.png)
