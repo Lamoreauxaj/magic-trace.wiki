@@ -14,7 +14,7 @@ This page aims to get you to your first trace ASAP.
 
 7. Run `./magic-trace attach -pid $(pidof demo) -output trace`. When you see the message that it's successfully attached, wait a couple seconds and control-C magic-trace. It will output a file called "trace" in your working directory.
 
-8. Open [Perfetto](https://ui.perfetto.dev/), click "Load Trace File" in the top-left-hand and give it the trace file generated in the previous step.
+8. Open [Perfetto](https://ui.perfetto.dev/), click "Open Trace File" in the top-left-hand and give it the trace file generated in the previous step.
 
 9. Once it's loaded, expand the trace by clicking the two little arrows in the main trace area.
 ![](https://user-images.githubusercontent.com/128969/160144161-7c5770af-7ab2-4df8-b180-5180f3840b1b.png)
