@@ -27,4 +27,4 @@ This page aims to get you to your first trace ASAP.
 1. Click and drag on the white space around the call stacks to measure. Plant flags by clicking in the timeline along the top. Using the measurement tool, measure how long it takes this program to read and write. On my screen it takes ~650ns.
 ![](https://user-images.githubusercontent.com/128969/160145942-77895199-6778-4395-901b-4ded56a40c04.png)
 
-Congratulations, you just magically traced your first program.
+Congratulations, you just magically traced your first program!
