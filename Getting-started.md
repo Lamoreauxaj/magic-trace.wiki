@@ -21,7 +21,7 @@ This page aims to get you to your first trace ASAP.
 1. That should have expanded into a trace. Your screen should now look something like this:
 ![](https://user-images.githubusercontent.com/128969/160144538-c5470d2f-bedf-4388-b529-8efdada3ccc5.png)
 
-1. Use WASD and the scroll wheel to navigate around. W zooms in (you'll need to zoom in a bunch to see anything useful), S zooms out, A moves left, D moves right, and scroll wheel moves your viewport up and down the stack. You'll only need to scroll to see particularly deep stack traces, it's probably not useful for this example. Zoom in until you can see individual calls to libc's read and write functions.
+1. Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> and the scroll wheel to navigate around. <kbd>W</kbd> zooms in (you'll need to zoom in a bunch to see anything useful), <kbd>S</kbd> zooms out, <kbd>A</kbd> moves left, <kbd>D/<kbd> moves right, and scroll wheel moves your viewport up and down the stack. You'll only need to scroll to see particularly deep stack traces, it's probably not useful for this example. Zoom in until you can see individual calls to `libc`'s read and write functions.
 ![](https://user-images.githubusercontent.com/128969/160145018-0b9d4655-60f0-49af-a8bd-23cdd8c25fd4.png)
 
 1. Click and drag on the white space around the call stacks to measure. Plant flags by clicking in the timeline along the top. Using the measurement tool, measure how long it takes this program to read and write. On my screen it takes ~650ns.
