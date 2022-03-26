@@ -1,0 +1,5 @@
+This page lists documentation we've found helpful in developing magic-trace.
+
+- [Perf's Intel PT documentation](https://raw.githubusercontent.com/torvalds/linux/master/tools/perf/Documentation/perf-intel-pt.txt)
+- [Perf wiki's page on Intel PT](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel®_Processor_Trace)
+- [Real World OCaml](https://dev.realworldocaml.org)
