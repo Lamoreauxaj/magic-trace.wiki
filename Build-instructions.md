@@ -22,8 +22,8 @@ cd magic-trace
 
 4. Install dependencies
 ```sh
-opam install ./magic-trace.opam --deps-only
 opam install ocamlformat
+opam install ./magic-trace.opam --deps-only
 ```
 
 5. Build, test, and autoformat it
