@@ -39,5 +39,3 @@ _build/default/bin/magic_trace_bin.exe -help
 ```
 
 7. [Set up your editor.](https://ocaml.org/learn/tutorials/up_and_running.html#Editor-support-for-OCaml)
-
-8. Hit up the [issue tracker](https://github.com/janestreet/magic-trace/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to find a bug to work on!
