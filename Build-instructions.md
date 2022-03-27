@@ -43,5 +43,3 @@ dune build @default @runtest @fmt --auto-promote
 ```sh
 _build/default/bin/magic_trace_bin.exe -help
 ```
-
-8. [Set up your editor.](https://ocaml.org/learn/tutorials/up_and_running.html#Editor-support-for-OCaml)
