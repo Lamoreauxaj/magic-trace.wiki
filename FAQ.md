@@ -1,8 +1,10 @@
 ### Why do my stack frames stairstep downwards and just generally look very broken?
 
-magic-trace reconstructs stack frames from a history of your program's control flow. That job is straightforward if your program creates and closes stack frames with `call` and `ret` instructions, but magic-trace is easily confused by non-trivial control flow like exceptions.
+magic-trace reconstructs stack frames from a history of your program's control flow. That job is straightforward if your program creates and closes stack frames with `call` and `ret` instructions. The actual constraint here is something along the lines of: all the transfer of control flow between functions must be limited to `call`s, `ret`s, and tail-position `jmp`s. There's an impedance mismatch between that rule and constructs like C's `longjmp` or C++ exceptions.
 
-We've done some work to fix this problem in limited situations (like exceptions in OCaml, unless one uses `raise_notrace`). But, in general, there is limited support in magic-trace for custom control flow and your stack frames will look a little wonky if they're traced. There's no general answer for this, we'll need to add some explicit code in magic-trace for every language and every runtime's custom control flow. We appreciate any incremental progress towards that goal from the community.
+We've done some work to make some popular exotic situations behave well, like most exceptions in OCaml. But, in general, magic-trace has limited support for custom control flow. If you do something fancy in a trace, your stack frames will look a little wonky. There's no general answer for this, we'll need to add some explicit code in magic-trace for every language and every runtime's custom control flow. We appreciate any incremental progress towards that goal from the community.
+
+For what it's worth, the bottom-most stack frame does not have this problem. That's always be believable, regardless of the control flow you used to get there.
 
 You might be thinking: "perf doesn't have this problem, why does magic-trace?". The reason is that perf samples your program at regular intervals and walks the stack. magic-trace doesn't have that luxury. It doesn't actually walk the stack, it merely gets a copy of your program's control flow and reconstructs stack frames from that.
 
