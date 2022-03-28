@@ -14,31 +14,25 @@ opam switch create magic-trace 4.13.1
 eval $(opam env --switch=magic-trace)
 ```
 
-3. Gain access to the latest version of Jane Street dependencies
-
-```sh
-opam repo add janestreet-bleeding https://ocaml.janestreet.com/opam-repository
-```
-
-4. Clone the magic-trace repo
+3. Clone the magic-trace repo
 ```sh
 git clone https://github.com/janestreet/magic-trace.git
 cd magic-trace
 ```
 
-5. Install dependencies
+4. Install dependencies
 ```sh
-opam install ocamlformat
 opam install ./magic-trace.opam --deps-only
+opam install ocamlformat
 ```
 
-6. Build, test, and autoformat it
+5. Build, test, and autoformat it
 
 ```sh
 dune build @default @runtest @fmt --auto-promote
 ```
 
-7. Run it
+6. Run it
 
 ```sh
 _build/default/bin/magic_trace_bin.exe -help
