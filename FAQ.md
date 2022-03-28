@@ -17,6 +17,12 @@ Magic-trace was unable to determine the function name. The root cause is usually
 - You're trying to trace into a globally installed library. You may need to install a `-dbg` variant of the library from your package manager.
 - There's bug in magic-trace. File an issue if you think so!
 
+### What do stack frames that say "[untraced]" mean?
+
+That's probably where you entered into the kernel. If you want to peek behind that curtain, enable kernel tracing.
+
+magic-trace is also prohibited from tracing into secure enclaves. But that's an extremely niche feature that you're probably not using.
+
 ### Why do I see trace data following a stop symbol?
 
 We SIGUSR2 a perf process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of perfetto if you're having trouble finding your stop symbol.
