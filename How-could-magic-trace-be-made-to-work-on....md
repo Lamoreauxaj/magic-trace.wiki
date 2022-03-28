@@ -15,3 +15,9 @@ One thing that might help people with Windows applications is using [Proton](htt
 # OSX
 
 This has the same problem as Windows support, except you don't have the option of using Proton. I know this isn't a great answer, but try porting your application (or at least the part of your application that you want to test) to Linux.
+
+# VMs
+
+KVM 5.0+ has support. You'll probably need to copy [whatever changes they made](https://bugzilla.kernel.org/show_bug.cgi?id=201565) into the hypervisor you want to use.
+
+We'd really love for magic-trace to work in public clouds. But it's on the owners of those clouds to enable Intel PT before it can. There's nothing we can do about it until they do; talk to your sales rep!
