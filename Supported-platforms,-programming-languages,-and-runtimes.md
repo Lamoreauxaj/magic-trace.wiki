@@ -39,3 +39,7 @@ We're not sure if any of this stuff works in any public cloud. If you find a pub
 ## Supported perf versions
 
 You need a relatively recent version of the perf userspace tools. The required version depends on the features you want to use. We will document the exact constraints more precisely soon.
+
+## Expanding this list
+
+[How could magic-trace be made to work on...](https://github.com/janestreet/magic-trace/wiki/How-could-magic-trace-be-made-to-work-on...)
