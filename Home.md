@@ -1,9 +1,9 @@
 - For Users
-  - [Supported platforms, programming languages, and runtimes](../Supported-platforms,-programming-languages,-and-runtimes)
-  - [Unsolicited reviews](../Unsolicited-reviews)
-  - [FAQ](../FAQ)
+  - [Supported platforms, programming languages, and runtimes](./Supported-platforms,-programming-languages,-and-runtimes)
+  - [Unsolicited reviews](./Unsolicited-reviews)
+  - [FAQ](./FAQ)
 - For Contributors
-  - [Build instructions](../Build-instructions)
-  - [A quick tour of the codebase](A-quick-tour-of-the-codebase)
-  - [How could magic-trace be made to work on...](../How-could-magic-trace-be-made-to-work-on...)
-  - [Reading list](../Reading-list)
+  - [Build instructions](./Build-instructions)
+  - [A quick tour of the codebase](./A-quick-tour-of-the-codebase)
+  - [How could magic-trace be made to work on...](./How-could-magic-trace-be-made-to-work-on...)
+  - [Reading list](./Reading-list)
