@@ -2,6 +2,7 @@
   - [Supported platforms, programming languages, and runtimes](./Supported-platforms,-programming-languages,-and-runtimes)
   - [Unsolicited reviews](./Unsolicited-reviews)
   - [FAQ](./FAQ)
+  - [About the UI](./About-the-UI)
 - For Contributors
   - [Build instructions](./Build-instructions)
   - [A quick tour of the codebase](./A-quick-tour-of-the-codebase)
