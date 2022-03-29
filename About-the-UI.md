@@ -1,6 +1,6 @@
-magic-trace's UI is a fork of [Perfetto](http://perfetto.dev/), part of the Android Open Source Project. That fork is maintained at [janestreet/perfetto](https://github.com/janestreet/perfetto/), and you can see our changes at that link.
+magic-trace's UI is a fork of [Perfetto](http://perfetto.dev/), part of the Android Open Source Project.
 
-A short summary of our changes:
+Our changes include:
 
 - Remove all tracking (Google Analytics)
 - Support nanosecond-scale traces
@@ -10,3 +10,5 @@ A short summary of our changes:
 - Add magic-trace examples instead of Android ones
 - Fixes for bugs that we found that are on their way upstream but haven't landed yet
 - Rebranding
+
+For a complete list of changes, as well as the source code, check out [the repo](https://github.com/janestreet/perfetto/).
