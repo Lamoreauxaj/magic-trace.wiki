@@ -1,5 +1,5 @@
 # AMD
-
+ 
 AMD chips don't have an equivalent to Intel PT. We'd love to add support as soon as they make one.
 
 # ARM
