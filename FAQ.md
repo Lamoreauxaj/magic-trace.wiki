@@ -26,3 +26,11 @@ For security reasons, magic-trace is prohibited from tracing [secure enclaves](h
 ### Why do I see trace data following a stop symbol?
 
 We SIGUSR2 a perf process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of perfetto if you're having trouble finding your stop symbol.
+
+### Why did you open source this?
+
+Two reasons:
+
+1. We want to work with people that care about software and its performance. If you're reading this, you should at least consider [applying to work at Jane Street](https://www.janestreet.com/join-jane-street/). We are producers and consumers of tools like this, and we'd love for you to join us.
+
+2. We need help from the community to really make magic-trace shine. Today, Intel PT is a relatively niche feature. It suffers from rough edges, lack of documentation, and general lack of excitement from the software development community. Our hope is that if we make it more accessible, more people will use Intel PT, then people will invest into making it even better.
