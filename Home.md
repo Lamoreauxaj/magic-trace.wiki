@@ -3,6 +3,7 @@
   - [Unsolicited reviews](./Unsolicited-reviews)
   - [FAQ](./FAQ)
   - [About the UI](./About-the-UI)
+  - [Compiling code for maximum compatibility with magic trace](./Compiling-code-for-maximum-compatibility-with-magic-trace)
 - For contributors
   - [Build instructions](./Build-instructions)
   - [A quick tour of the codebase](./A-quick-tour-of-the-codebase)
