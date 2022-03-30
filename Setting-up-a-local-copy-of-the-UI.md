@@ -1,0 +1,27 @@
+magic-trace can, but does not by default, serve its own UI after it takes a trace. That saves you from having to `scp` trace files around, at the cost of having to build the UI and then keep it around somewhere.
+
+Besides being convenient, a local UI is also handy if you don't trust that our hosted version is entirely client-sided, or if it's unavailable.
+
+# Initial setup
+
+The site only builds on Linux machines.
+
+1. Clone our github repo
+```
+git clone git@github.com:janestreet/perfetto.git
+cd perfetto
+```
+
+2. Build it
+```
+tools/install-build-deps --ui
+ui/build
+```
+
+3. Your site was generated in `out/`. It's entirely self-contained and you can freely copy it out to a shared filesystem somewhere if you want to make it available to your whole company.
+
+# Using it
+
+You need to point magic-trace at wherever you built that site. Do so by setting the environment variable `MAGIC_TRACE_PERFETTO_DIR=/path/to/out`. You'll know the path is right if it contains a folder called `ui`.
+
+Setting that environment unlocks a new command line argument: `-serve`, which you can use to change the port on which Perfetto is served.
