@@ -6,7 +6,7 @@ Run `grep intel_pt /proc/cpuinfo` to check if your machine and kernel have at le
 
 ## Supported CPUs
 
-magic-trace relies on [Intel Processor Trace](https://man7.org/linux/man-pages/man1/perf-intel-pt.1.html), which only really starts to be functional on relatively recent Intel CPUs. That means *it doesn't support ARM*, and *it doesn't support AMD*. There are known bugs on [Broadwell](https://en.wikipedia.org/wiki/Broadwell_(microarchitecture)), and we didn't bother trying anything older than that.
+magic-trace relies on [Intel Processor Trace](https://man7.org/linux/man-pages/man1/perf-intel-pt.1.html), which only really starts to be functional on relatively recent Intel CPUs. That means *it doesn't support ARM*, and *it doesn't support AMD*. There are timer resolution limitations on [Broadwell](https://en.wikipedia.org/wiki/Broadwell_(microarchitecture)), which was the first generation to support Intel PT.
 
 In general, that means "anything at least as recent as Skylake". We regularly test on:
 
