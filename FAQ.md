@@ -6,7 +6,7 @@ We've done some work to make some popular exotic situations behave well, like mo
 
 For what it's worth, the bottom-most stack frame does not have this problem. That's always be believable regardless of the control flow you used to get there.
 
-You might be thinking: "perf doesn't have this problem, why does magic-trace?". The reason is that perf samples your program at regular intervals and walks the stack. magic-trace doesn't have that luxury. It doesn't actually walk the stack, it merely gets a copy of your program's control flow and reconstructs stack frames from that.
+You might be thinking: "`perf` doesn't have this problem, why does magic-trace?". The reason is that `perf` samples your program at regular intervals and walks the stack. magic-trace doesn't have that luxury. It doesn't actually walk the stack, it merely gets a copy of your program's control flow and reconstructs stack frames from that. `perf` in LBR mode has the same caveats.
 
 ### What do stack frames that say "[unknown]" mean?
 
@@ -25,7 +25,11 @@ For security reasons, magic-trace is prohibited from tracing [secure enclaves](h
 
 ### Why do I see trace data following a stop symbol?
 
-We SIGUSR2 a perf process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of perfetto if you're having trouble finding your stop symbol.
+We SIGUSR2 a `perf` process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of perfetto if you're having trouble finding your stop symbol.
+
+### Why does the snapshot symbol marker not perfectly line up with when my stop symbol was called?
+
+The time is sampled in two different locations. The stack timeline view is reconstructed from timestamps produced by Intel PT, while the snapshot markers come from the timestamp associated with the breakpoint hit event magic-trace receives from `perf`. In our testing, the skid between these two appears to be ~3-4us.
 
 ### Why did you open source this?
 
