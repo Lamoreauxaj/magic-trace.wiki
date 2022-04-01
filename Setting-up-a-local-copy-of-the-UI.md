@@ -18,7 +18,7 @@ tools/install-build-deps --ui
 ui/build
 ```
 
-3. Your site was generated in `out/`. It's entirely self-contained and you can freely copy it out to a shared filesystem somewhere if you want to make it available to your whole company.
+3. Your site was generated in `ui/out/`. It's entirely self-contained and you can freely copy it out to a shared filesystem somewhere if you want to make it available to your whole company.
 
 # Using it
 
