@@ -1,6 +1,8 @@
 This page is a short tour of the magic-trace codebase. Its target audience is someone who wants to contribute to magic-trace, but has never looked at the code before.
 
-Before you start poking around the code, you definitely want to make sure you have an [editor](https://ocaml.org/learn/tutorials/up_and_running.html#Editor-support-for-OCaml) that supports "show me the type of the thing under my cursor". Reading OCaml code without that is very hard; many types are inferred automatically by the compiler instead of explicitly annotated.
+Magic-trace invokes perf in [`intel_pt` mode](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel®_Processor_Trace) and turns its output into [Fuscia traces](https://fuchsia.dev/fuchsia-src/reference/tracing/trace-format) that can be read by [Perfetto](https://perfetto.dev). In some sense, it's a glorified text filter that leaves the heavy lifting to perf. There's some complexity in turning perf's linear history of control flow into usable stack traces, but that's about it.
+
+Anyhow, before you start poking around the code you definitely want to make sure you have your [editor](https://ocaml.org/learn/tutorials/up_and_running.html#Editor-support-for-OCaml) set up. It should, at the very least, support "show me the type of the thing under my cursor". Reading OCaml code without that is very hard; many types are inferred automatically by the compiler instead of explicitly annotated.
 
 The entry point to magic-trace is in `src/trace.ml`.
 
@@ -8,6 +10,6 @@ The code that shells out to perf and interprets perf output is in `src/perf_tool
 
 The code that turns the parsed perf output into a trace is in `src/trace_writer.ml`. It also happens to be where the logic that turns control flow into call stacks lives.
 
-`demo/` contains small self-contained example programs that you can test magic-trace with.
+`demo/` contains small self-contained example programs that you can test magic-trace with. Some of those examples don't generate reasonable traces yet, they're aspirational. `./demo/demo.c` should always look good.
 
 `lib/` contains vendored dependencies, as well as `lib/magic_trace` which is an ocaml library that OCaml applications can use for "start" and "stop" trace markers.
