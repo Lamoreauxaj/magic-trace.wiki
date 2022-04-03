@@ -9,6 +9,8 @@ It comes with some restrictions that magic-trace tries to automatically fix for 
 - The size must be an integer number of pages.
 - The number of pages must be a power of 2.
 
+Another caveat is that the "snapshot size" refers to the size of the compressed Intel PT stream, not to the Fuchsia trace file size. But the trace viewer only struggles on large Fuchsia trace files. In general, those two things are correlated. But if your program is just a single for loop in a function, the Intel PT trace will contain lots of jumps (and therefore be large) but the Fuchsia trace will only see one function call (and therefore be small).
+
 The perf docs for configuring this are pretty obtuse:
 
 ```
