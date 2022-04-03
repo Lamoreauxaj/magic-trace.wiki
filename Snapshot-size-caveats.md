@@ -1,6 +1,6 @@
 `-snapshot-size _` appears at first glance to be a simple argument, but it's not. This page tries to give you a full appreciation of what's actually going on.
 
-`perf` actually has two non-orthogonal ways to configure snapshot size: "changing the snapshot size", `-S{int}` and "changing the auxtrace mmap size" `-m,{int}`. The docs for the former say that the default is the latter, so magic-trace only provides a way to configure the latter.
+`perf` actually has two non-orthogonal ways to configure snapshot size: "changing the snapshot size", `-S{int}` and "changing the auxtrace mmap size" `-m,{int}`. The docs for the former say that the default is the latter, so, to keep things simple, magic-trace only provides a way to configure the latter.
 
 Changing the "auxtrace mmap size" changes the number of memory pages that perf `mlock`s (i.e. prevents from swapping to disk) to store Intel PT trace data. That data is much more compact than Fuchsia trace files, so setting a small value here might still result in a large trace.
 
@@ -9,7 +9,7 @@ It comes with some restrictions that magic-trace tries to automatically fix for 
 - The size must be an integer number of pages.
 - The number of pages must be a power of 2.
 
-Another caveat is that the "snapshot size" refers to the size of the compressed Intel PT stream, not to the Fuchsia trace file size. But the trace viewer only struggles on large Fuchsia trace files. In general, those two things are correlated. But if your program is just a single for loop in a function, the Intel PT trace will contain lots of jumps (and therefore be large) but the Fuchsia trace will only see one function call (and therefore be small).
+Another caveat is that the "snapshot size" refers to the size of the compressed Intel PT stream, not to the Fuchsia trace file size, but the trace viewer only struggles on large Fuchsia trace files. In general, those two things are correlated. But if your program is just a single for loop in a function, the Intel PT trace will contain lots of jumps (and therefore be large) but the Fuchsia trace will only see one function call (and therefore be small).
 
 The perf docs for configuring this are pretty obtuse:
 
