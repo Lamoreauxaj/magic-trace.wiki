@@ -7,7 +7,7 @@ Attaching a full 64-bit timestamp to each control flow event would generate too 
 * Mini Timestamp Counter (MTC)
 * Cycle Accurate Mode (CYC)
 
-A more in-depth description of these updates than is worth reproducing here can be found in [`man 1 perf-intel-pt`](https://man7.org/linux/man-pages/man1/perf-intel-pt.1.html).
+A more in-depth description of these updates than is worth reproducing here can be found in [`man 1 perf-intel-pt`](https://man7.org/linux/man-pages/man1/perf-intel-pt.1.html). 
 
 magic-trace's modes map to Intel PT configuration bits as follows:
 
