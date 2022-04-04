@@ -1,4 +1,4 @@
-magic-trace supports four timer resolution modes to `-timer-resolution`: `Low`, `Normal, `High`, and `Custom`. This page attempts to demystify what they mean. 
+magic-trace supports four timer resolution modes to `-timer-resolution`: `Low`, `Normal`, `High`, and `Custom`. This page attempts to demystify what they mean. 
 
 Attaching a full 64-bit timestamp to each control flow event would generate too much data to process, so Intel Processor Trace can be configured to synthesize four types of timing updates:
 
