@@ -20,4 +20,4 @@ The key take-away is that under `Normal` timing resolution, magic-trace will rec
 
 In `High` mode, magic-trace instructs the hardware to generate a timing update on every function return, such that while function call timestamps may not be entirely precise, function end timestamps will be.
 
-As a rough rule of thumb, with the default snapshot buffer size, `Low` allows recording ~20ms of trace data, `Normal` ~10ms, and `High` `5ms.
+As a rough rule of thumb, with the default snapshot buffer size, `Low` allows recording ~20ms of trace data, `Normal` ~10ms, and `High` ~5ms.
