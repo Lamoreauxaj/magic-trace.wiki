@@ -6,7 +6,9 @@ Run `grep intel_pt /proc/cpuinfo` to check if your machine and kernel have at le
 
 ## Supported perf versions
 
-You need a perf from Linux 5.4 or greater. If your Linux is too old, build the perf userspace tools from a more recent version of Linux and use that. In our experience, it just works.
+You need a perf from Linux 5.4 or greater. Kernel tracing support is better in Linux 5.5, but acceptable in versions from before then.
+
+If your Linux is too old, build the perf userspace tools from the [most recent stable release of Linux](https://www.kernel.org) and use that.
 
 ## Supported CPUs
 
