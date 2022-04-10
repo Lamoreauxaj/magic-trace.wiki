@@ -1,14 +1,18 @@
 ## Supported operating systems
 
-magic-trace only supports Linux. It relies on [perf](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace), which is Linux specific. We do not think this is a fundamental limitation of magic-trace, and would welcome patches to support other operating systems.
+magic-trace only supports Linux. It relies on [`perf`](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace), which is Linux specific. We do not think this is a fundamental limitation of magic-trace, and would welcome patches to support other operating systems.
 
 Run `grep intel_pt /proc/cpuinfo` to check if your machine and kernel have at least some support for Intel PT.
 
-## Supported perf versions
+## Supported `perf` versions
 
-You need a perf from Linux 5.4 or greater. Kernel tracing support is better in Linux 5.5, but acceptable in versions from before then.
+magic-trace attempts to detect the features supported by a given `perf` version, and gracefully fallback where possible.
 
-If your Linux is too old, build the perf userspace tools from the [most recent stable release of Linux](https://www.kernel.org) and add it to your PATH.
+* You need a `perf` from Linux 3.10 or greater.
+* `magic-trace run` without a `-trigger` symbol (i.e., snapshot-on-exit) requires 5.5+.
+* Kernel tracing support is better in Linux 5.5, but acceptable in versions from before then.
+
+If your Linux is too old, build the `perf` userspace tools from the [most recent stable release of Linux](https://www.kernel.org) and *prepend* it to your `$PATH`.
 
 ## Supported CPUs
 
@@ -41,10 +45,6 @@ We want to eventually support everything under the sun. Community contributions 
 If your workload is virtualized, the host must be running [KVM](https://www.linux-kvm.org/page/Main_Page) with kernel version 5.0+.
 
 We're not sure if any of this stuff works in any public cloud. If you find a public cloud that does work, please file an issue to let us know.
-
-## Supported perf versions
-
-You need a relatively recent version of the perf userspace tools. The required version depends on the features you want to use. We will document the exact constraints more precisely soon.
 
 ## Expanding this list
 
