@@ -25,7 +25,7 @@ For security reasons, magic-trace is prohibited from tracing [secure enclaves](h
 
 ### Why do I see trace data following a stop symbol?
 
-We SIGUSR2 a `perf` process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of Perfetto if you're having trouble finding your stop symbol.
+We send a signal to a `perf` process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of Perfetto if you're having trouble finding your stop symbol.
 
 ### Why does the snapshot symbol marker not perfectly line up with when my stop symbol was called?
 
