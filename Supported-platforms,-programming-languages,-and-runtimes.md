@@ -9,8 +9,8 @@ Run `grep intel_pt /proc/cpuinfo` to check if your machine and kernel have at le
 magic-trace attempts to detect the features supported by a given `perf` version, and gracefully fallback where possible.
 
 * You need a `perf` from Linux 3.10 or greater.
-* `magic-trace run` without a `-trigger` symbol (i.e., snapshot-on-exit) requires 5.5+.
-* Kernel tracing support is better in Linux 5.5, but acceptable in versions from before then.
+* `magic-trace run` without a `-trigger` symbol (i.e., snapshot-on-exit) requires perf 5.4 or greater.
+* Kernel tracing support is better in perf 5.5, but acceptable in versions from before then.
 
 If your Linux is too old, build the `perf` userspace tools from the [most recent stable release of Linux](https://www.kernel.org) and *prepend* it to your `$PATH`.
 
