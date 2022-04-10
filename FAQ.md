@@ -21,7 +21,7 @@ Magic-trace was unable to determine the function name. The root cause is usually
 
 That's probably where you entered into the kernel. If you want to peek behind that curtain, enable kernel tracing.
 
-For security reasons, magic-trace is prohibited from tracing [secure enclaves](https://en.wikipedia.org/wiki/Software_Guard_Extensions).
+There's other, less likely reasons this can happen, too. We don't know all of them, but they're for relatively niche reasons like attempting to trace into a [secure enclave](https://en.wikipedia.org/wiki/Software_Guard_Extensions).
 
 ### What do the little arrows in my traces mean?
 
