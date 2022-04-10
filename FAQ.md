@@ -31,10 +31,14 @@ We send a signal to a `perf` process, scheduling, etc. We could filter it out, b
 
 The time is sampled in two different locations. The stack timeline view is reconstructed from timestamps produced by Intel PT, while the snapshot markers come from the timestamp associated with the breakpoint hit event magic-trace receives from `perf`. In our testing, the skid between these two appears to be ~3-4us.
 
+### What do the little arrows in my traces mean?
+
+They're events that took "zero" time. Of course, nothing takes zero time, this is an artifact of how Intel PT works. Intel PT only provides timing updates every few (5-ish) events. So if you trace a function call and return before any timing updates are sent, it looks to magic-trace like the event took no time at all.
+
 ### Why did you open source this?
 
 Two reasons:
 
 1. We want to work with people that care about software and its performance. If you're reading this, you should at least consider [applying to work at Jane Street](https://www.janestreet.com/join-jane-street/). We are producers and consumers of tools like this, and we'd love for you to join us.
 
-2. We need help from the community to really make magic-trace shine. Today, Intel PT is a relatively niche feature. It suffers from rough edges, lack of documentation, and general lack of excitement from the software development community. Our hope is that if we make it more accessible, more people will use Intel PT, then people will invest into making it even better.
+2. We need help from the community to really make magic-trace shine. Intel PT is a relatively niche feature. It suffers from rough edges, lack of documentation, and general disuse by the software development community. We hope that if more people use it, more people will work to improve it.
