@@ -23,6 +23,10 @@ That's probably where you entered into the kernel. If you want to peek behind th
 
 For security reasons, magic-trace is prohibited from tracing [secure enclaves](https://en.wikipedia.org/wiki/Software_Guard_Extensions).
 
+### What do the little arrows in my traces mean?
+
+They're events that took "zero" time. Of course, nothing takes zero time, this is an artifact of how Intel PT works. Intel PT only provides timing updates every few (5-ish) events. So if you trace a function call and return before any timing updates are sent, it looks to magic-trace like the event took no time at all.
+
 ### Why do I see trace data following a stop symbol?
 
 We send a signal to a `perf` process, scheduling, etc. We could filter it out, but figured that most users would rather have the extra data than not have it. There's a search bar at the top of Perfetto if you're having trouble finding your stop symbol.
@@ -30,10 +34,6 @@ We send a signal to a `perf` process, scheduling, etc. We could filter it out, b
 ### Why does the snapshot symbol marker not perfectly line up with when my stop symbol was called?
 
 The time is sampled in two different locations. The stack timeline view is reconstructed from timestamps produced by Intel PT, while the snapshot markers come from the timestamp associated with the breakpoint hit event magic-trace receives from `perf`. In our testing, the skid between these two appears to be ~3-4us.
-
-### What do the little arrows in my traces mean?
-
-They're events that took "zero" time. Of course, nothing takes zero time, this is an artifact of how Intel PT works. Intel PT only provides timing updates every few (5-ish) events. So if you trace a function call and return before any timing updates are sent, it looks to magic-trace like the event took no time at all.
 
 ### Why did you open source this?
 
