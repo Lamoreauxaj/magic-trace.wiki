@@ -30,9 +30,9 @@ Intel PT generated an "OVF packet". The Intel Software Developer's Manual says:
 
 <img width="800" alt="325462-sdm-vol-1-2abcd-3abcd.pdf" src="https://user-images.githubusercontent.com/128969/163656534-b61f7d7c-b943-425e-8fbb-0a43eef06ee5.png">
 
-It's a little vague, but based on our reading of this, it happens when the application + Intel PT use more memory bandwidth than what's available. When that happens, the application takes priority and Intel PT drops packets.
+It's a little vague, but based on our reading of this, it happens when the application + Intel PT use more memory bandwidth than what's available. When that happens, the application takes priority and Intel PT drops packets. People have also noticed drops around [C-state transitions](https://www.dell.com/support/kbdoc/en-us/000060621/what-is-the-c-state), but I haven't been able to find any documentation from Intel to corroborate that.
 
-When magic-trace sees this happen, it clears all stack frames and the generated trace may look discontinuous around that point. Please file an issue if this looks severely broken. We do try hard to behave right in this scenario and it's something we've screwed up before.
+When magic-trace sees an overflow, it clears all stack frames and the generated trace may look discontinuous around that point. Please file an issue if this looks severely broken. We do try hard to behave right in this scenario and it's something we've screwed up before.
 
 ### What do the little arrows in my traces mean?
 
