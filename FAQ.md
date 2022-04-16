@@ -46,6 +46,10 @@ We send a signal to a `perf` process, scheduling, etc. We could filter it out, b
 
 The time is sampled in two different locations. The stack timeline view is reconstructed from timestamps produced by Intel PT, while the snapshot markers come from the timestamp associated with the breakpoint hit event magic-trace receives from `perf`. In our testing, the skid between these two appears to be ~3-4us.
 
+### Why is my snapshot symbol not triggering?
+
+Maybe that function was inlined? Tell your compiler not to inline it. If that still doesn't work, try to create a minimal reproducible example of the problem and file an issue.
+
 ### Why did you open source this?
 
 Two reasons:
