@@ -4,16 +4,15 @@ magic-trace reconstructs stack frames from a history of your program's control f
 
 We've done some work to make some popular exotic situations behave well, like most exceptions in OCaml. But, in general, magic-trace has limited support for custom control flow. If you do something fancy in a trace, your stack frames will look a little wonky. There's no general answer for this, we'll need to add some explicit code in magic-trace for every language and every runtime's custom control flow. We appreciate any incremental progress towards that goal from the community.
 
-For what it's worth, the bottom-most stack frame does not have this problem. That's always be believable regardless of the control flow you used to get there.
+For what it's worth, the bottom-most stack frame does not have this problem. That's always trustworthy regardless of the control flow you used to get there.
 
 You might be thinking: "`perf` doesn't have this problem, why does magic-trace?". The reason is that `perf` samples your program at regular intervals and walks the stack. magic-trace doesn't have that luxury. It doesn't actually walk the stack, it merely gets a copy of your program's control flow and reconstructs stack frames from that. `perf` in LBR mode has the same caveats.
 
 ### What do stack frames that say "[unknown]" mean?
 
-Magic-trace was unable to determine the function name. The root cause is usually missing debug symbols that magic-trace understands. Some common reasons to run into this are:
+magic-trace was unable to determine the function name. The root cause is usually missing debug symbols that magic-trace understands. Some common reasons to run into this are:
 
 - Your program was compiled without debug symbols.
-- Your program was compiled with *split* debug symbols, which magic-trace does not support.
 - You're trying to trace into a globally installed library which doesn't have debug symbols. You may need to install a `-dbg` variant of the library from your package manager.
 - There's bug in magic-trace. File an issue if you think so!
 
