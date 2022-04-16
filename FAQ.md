@@ -24,6 +24,16 @@ If you've enabled kernel tracing, the next most likely reason is that your proce
 
 There's other, less likely reasons this can happen, too. We don't know all of them, but they're for relatively niche reasons like attempting to trace into a [secure enclave](https://en.wikipedia.org/wiki/Software_Guard_Extensions).
 
+### What do arrows that say "[decode error: Overflow packet]" mean?
+
+Intel PT generated an "OVF packet". The Intel Software Developer's Manual says:
+
+<img width="800" alt="325462-sdm-vol-1-2abcd-3abcd.pdf" src="https://user-images.githubusercontent.com/128969/163656534-b61f7d7c-b943-425e-8fbb-0a43eef06ee5.png">
+
+It's a little vague, but based on our reading of this, it happens when the application + Intel PT use more memory bandwidth than what's available. When that happens, the application takes priority and Intel PT drops packets.
+
+When magic-trace sees this happen, it clears all stack frames and the generated trace may look discontinuous around that point. Please file an issue if this looks severely broken. We do try hard to behave right in this scenario and it's something we've screwed up before.
+
 ### What do the little arrows in my traces mean?
 
 They're events that took "zero" time. Of course, nothing takes zero time, this is an artifact of how Intel PT works. Intel PT only provides timing updates every few (5-ish) events. So if you trace a function call and return before any timing updates are sent, it looks to magic-trace like the event took no time at all.
