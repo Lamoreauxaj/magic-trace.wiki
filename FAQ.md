@@ -10,7 +10,7 @@ You might be thinking: "`perf` doesn't have this problem, why does magic-trace?"
 
 ### What do stack frames that say "[unknown]" mean?
 
-magic-trace was unable to determine the function name. The root cause is usually missing debug symbols that magic-trace understands. Some common reasons to run into this are:
+magic-trace was unable to determine the function name. The root cause is usually that your program is missing debug symbols. Some common reasons that can happen are:
 
 - Your program was compiled without debug symbols.
 - You're trying to trace into a globally installed library which doesn't have debug symbols. You may need to install a `-dbg` variant of the library from your package manager.
