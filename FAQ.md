@@ -43,4 +43,4 @@ The time is sampled in two different locations. The stack timeline view is recon
 
 1. We want to work with people that care about software and its performance. If you're reading this, you should at least consider [applying to work at Jane Street](https://www.janestreet.com/join-jane-street/). We are producers and consumers of tools like this, and we'd love for you to join us.
 
-2. We need help from the community to really make magic-trace shine. Intel PT is a relatively niche feature. It suffers from rough edges, lack of documentation, and general disuse by the software development community. We hope that if more people use it, more people will work to improve it.
+2. We need help from the community to really make magic-trace shine. Intel PT is a relatively niche feature; it suffers from rough edges, lack of documentation, and general disuse by the software development community. We hope that if more people see how useful it is, more people will work to improve it.
