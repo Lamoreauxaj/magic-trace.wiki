@@ -14,7 +14,7 @@ Magic-trace was unable to determine the function name. The root cause is usually
 
 - Your program was compiled without debug symbols.
 - Your program was compiled with *split* debug symbols, which magic-trace does not support.
-- You're trying to trace into a globally installed library. You may need to install a `-dbg` variant of the library from your package manager.
+- You're trying to trace into a globally installed library which doesn't have debug symbols. You may need to install a `-dbg` variant of the library from your package manager.
 - There's bug in magic-trace. File an issue if you think so!
 
 ### What do stack frames that say "[untraced]" mean?
