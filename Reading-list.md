@@ -5,4 +5,4 @@ This page lists documentation we've found helpful in developing magic-trace.
 - [Real World OCaml](https://dev.realworldocaml.org)
 - [Tristan's secret documentation on the magic-trace "direct" backend](https://github.com/janestreet/magic-trace/blob/master/direct_backend/README.md)
 - [Tristan's blog post from when he was considering writing his own trace visualizer](https://thume.ca/2021/03/14/iforests/)
-- Volume 3, Chapter 35 of the [Intel SDM](https://cdrdv2.intel.com/v1/dl/getContent/671200) documents Intel Processor Trace.
+- Volume 3, Chapter 35 of [Intel's Software Developer's Manual](https://cdrdv2.intel.com/v1/dl/getContent/671200) documents Intel Processor Trace.
