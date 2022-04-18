@@ -1,6 +1,7 @@
 - For users
   - [Supported platforms, programming languages, and runtimes](./Supported-platforms,-programming-languages,-and-runtimes)
   - [Unsolicited reviews](./Unsolicited-reviews)
+  - [Prior art](./Prior-art)
   - [FAQ](./FAQ)
   - UI
     - [About](./About-the-UI)
