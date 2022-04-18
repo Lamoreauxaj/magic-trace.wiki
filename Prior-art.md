@@ -21,3 +21,12 @@ The advantages of speedscope are:
 - it works everywhere `perf` works
 - you see the complete stack frame instead of just stack frames that had active control flow during the trace
 - the data rate is lower, so it's feasible to collect traces over longer periods of time
+
+## [RAD Telemetry](http://www.radgametools.com/telemetry.htm)
+
+RAD Telemetry is what we wish we had to visualize these traces. This tool is extremely responsive and the traces are space efficient. RAD Telemetry is something we aspire to; it's just beautiful.
+
+The main distinction from magic-trace, other than the slick UI, is:
+
+- You either need to sample or manually instrument your code. It doesn't discover all control flow automatically like magic-trace does.
+- It's expensive. Their licensing story is "email us".
