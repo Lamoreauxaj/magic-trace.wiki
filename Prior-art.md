@@ -19,7 +19,7 @@ RAD Telemetry is what we wish we had to visualize these traces. This tool is ext
 The main distinction from magic-trace, other than the slick UI, is:
 
 - You either need to sample or manually instrument your code. It doesn't discover all control flow automatically like magic-trace does.
-- It's expensive. Their licensing story is "email us".
+- It's probably expensive? Their licensing story is "email us".
 
 We deeply regret that [magic-trace doesn't work on Windows](./How-could-magic-trace-be-made-to-work-on...#windows), if only because it means game-devs don't get to easily use it.
 
