@@ -12,6 +12,15 @@ Flame Graphs are the first attempt I know of to translate linear profiles result
 
 They work natively with perf, and are based on sampling call stacks. One key distinction from magic-trace is that the X axis is not time. You can still easily see what your application did in aggregate, but not a timeline of what happened.
 
+## [RAD Telemetry](http://www.radgametools.com/telemetry.htm)
+
+RAD Telemetry is what we wish we had to visualize these traces. This tool is extremely responsive and the traces are space efficient. RAD Telemetry is something we aspire to; it's just beautiful.
+
+The main distinction from magic-trace, other than the slick UI, is:
+
+- You either need to sample or manually instrument your code. It doesn't discover all control flow automatically like magic-trace does.
+- It's expensive. Their licensing story is "email us".
+
 ## [Speedscope](https://speedscope.app)
 
 Speedscope allows users to visualize a timeline of stack frames, just like magic-trace. The main distinction between the two is that magic-trace uses Intel PT to trace *all* control flow, whereas speedscope uses perf to periodically sample stack frames.
@@ -21,12 +30,3 @@ The advantages of speedscope are:
 - it works everywhere `perf` works
 - you see the complete stack frame instead of just stack frames that had active control flow during the trace
 - the data rate is lower, so it's feasible to collect traces over longer periods of time
-
-## [RAD Telemetry](http://www.radgametools.com/telemetry.htm)
-
-RAD Telemetry is what we wish we had to visualize these traces. This tool is extremely responsive and the traces are space efficient. RAD Telemetry is something we aspire to; it's just beautiful.
-
-The main distinction from magic-trace, other than the slick UI, is:
-
-- You either need to sample or manually instrument your code. It doesn't discover all control flow automatically like magic-trace does.
-- It's expensive. Their licensing story is "email us".
