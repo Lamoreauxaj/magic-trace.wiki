@@ -10,7 +10,7 @@ The main advantage of using perf over magic-trace is that it does more than magi
 
 Flame Graphs are the first attempt I know of to translate linear profiles results into call stacks. To say they're an inspiration is an understatement; they've been an inspiration for basically every performance tool since.
 
-They work natively with perf, and are based on sampling call stacks. One key distinction from magic-trace is that the X axis is not time. You can still easily see what your application did in aggregate.
+They work natively with perf, and are based on sampling call stacks. One key distinction from magic-trace is that the X axis is not time. You can still easily see what your application did in aggregate, but not a timeline of what happened.
 
 ## [Speedscope](https://speedscope.app)
 
