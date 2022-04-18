@@ -21,6 +21,8 @@ The main distinction from magic-trace, other than the slick UI, is:
 - You either need to sample or manually instrument your code. It doesn't discover all control flow automatically like magic-trace does.
 - It's expensive. Their licensing story is "email us".
 
+We deeply regret that [magic-trace doesn't work on Windows](./How-could-magic-trace-be-made-to-work-on...#windows), if only because it means game-devs don't get to easily use it.
+
 ## [Speedscope](https://speedscope.app)
 
 Speedscope allows users to visualize a timeline of stack frames, just like magic-trace. The main distinction between the two is that magic-trace uses Intel PT to trace *all* control flow, whereas speedscope uses perf to periodically sample stack frames.
