@@ -32,3 +32,11 @@ The advantages of speedscope are:
 - it works everywhere `perf` works
 - you see the complete stack frame instead of just stack frames that had active control flow during the trace
 - the data rate is lower, so it's feasible to collect traces over longer periods of time
+
+## [pprof](https://github.com/google/pprof)
+
+pprof is a tool for visualizing profiles, generated from any source. One source is [perf profiles](https://github.com/google/perf_data_converter), but it defines a flexible protobuffer format for profiles (roughly, repeated samples with data and stack traces) which any profiling tool can generate.
+
+It takes these profiles and visualizes them with an innovative DAG format, giving much better visibility than `perf report` into the weight of various sections of a profile, and allows powerful filtering.
+
+Its primary downside relative to magic-trace is that it works on sampled profiles, not traces.
