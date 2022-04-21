@@ -12,6 +12,3 @@ magic-trace was entirely based on the fact that it works in slices at any zoom l
 
 > "The key advantages of magic-trace seem to be (a) it's really easy to use, and (b) because the data is a complete-if-short trace, it's really easy to interpret. I should say: magic-trace has some downsides. There are some bugs, both in our code, and in some revisions of Intel's hardware, that make it not always work reliably. And it can only be used on Intel chips (so, no AMD boxes for now, and no ARM boxes should we ever decide to care about them), and you need a physical machine, rather than a VM, to run it on. But still, all in, a very effective tool."
 - Yaron Minsky, Jane Street
-
-> "I can't believe you open-sourced that."
-- Anonymous, Jump Trading
