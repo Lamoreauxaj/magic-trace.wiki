@@ -10,6 +10,8 @@ The code that shells out to perf and interprets perf output is in `src/perf_tool
 
 The code that turns the parsed perf output into a trace is in `src/trace_writer.ml`. It also happens to be where the logic that turns control flow into call stacks lives.
 
+`core/event.ml` contains the type definition of a parsed perf event. It's the data that's fed from the `perf_tool_backend` to the `trace_writer`.
+
 `demo/` contains small self-contained example programs that you can test magic-trace with. Some of those examples don't generate reasonable traces yet, they're aspirational. `./demo/demo.c` should always look good.
 
 `lib/` contains `lib/magic_trace` which is an ocaml library that OCaml applications can use for "start" and "stop" trace markers.
