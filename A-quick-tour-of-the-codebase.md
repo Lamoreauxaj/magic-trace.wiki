@@ -12,4 +12,4 @@ The code that turns the parsed perf output into a trace is in `src/trace_writer.
 
 `demo/` contains small self-contained example programs that you can test magic-trace with. Some of those examples don't generate reasonable traces yet, they're aspirational. `./demo/demo.c` should always look good.
 
-`lib/` contains vendored dependencies, as well as `lib/magic_trace` which is an ocaml library that OCaml applications can use for "start" and "stop" trace markers.
+`lib/` contains `lib/magic_trace` which is an ocaml library that OCaml applications can use for "start" and "stop" trace markers.
