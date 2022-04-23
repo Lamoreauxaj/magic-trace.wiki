@@ -1,6 +1,4 @@
-In our experience, magic-trace tends to make applications 2%-10% slower, and the application will stall for ~10us when magic-trace takes a snapshot. All in, I think it's fair to say that magic-trace has less overhead than `perf -g`, and more overhead than `perf -glbr`.
-
-Overhead comes from two things: memory bandwidth consumption and a breakpoint when magic-trace takes a snapshot.
+In our experience, magic-trace tends to make applications 2%-10% slower, but most applications should come in closer to 2% than 10%. Additionally, the application will stall for ~10us when magic-trace takes a snapshot. All in, I think it's fair to say that magic-trace has less overhead than `perf -g`, and more overhead than `perf -glbr`.
 
 ## Memory bandwidth
 
