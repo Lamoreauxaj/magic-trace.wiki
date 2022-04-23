@@ -3,6 +3,7 @@
   - [Unsolicited reviews](./Unsolicited-reviews)
   - [Prior art](./Prior-art)
   - [FAQ](./FAQ)
+  - [Overhead](./Overhead)
   - UI
     - [About](./About-the-UI)
     - [Setting up a local copy](./Setting-up-a-local-copy-of-the-UI)
