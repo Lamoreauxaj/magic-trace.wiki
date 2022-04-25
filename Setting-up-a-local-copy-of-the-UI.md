@@ -8,7 +8,7 @@ The site only builds on Linux machines.
 
 1. Clone our github repo
 ```
-git clone git@github.com:janestreet/perfetto.git
+git clone https://github.com/janestreet/perfetto.git
 cd perfetto
 ```
 
