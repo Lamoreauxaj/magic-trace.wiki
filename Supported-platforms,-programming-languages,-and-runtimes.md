@@ -44,7 +44,9 @@ We want to eventually support everything under the sun. Community contributions 
 
 If your workload is virtualized, the host must be running [KVM](https://www.linux-kvm.org/page/Main_Page) with kernel version 5.0+.
 
-We're not sure if any of this stuff works in any public cloud. If you find a public cloud that does work, please file an issue to let us know.
+We're not sure if any of this stuff works on VMs in any public cloud. If you find a public cloud that does work, please file an issue to let us know.
+
+We've heard of people seeing success on AWS `c6i.metal` instances, but those aren't VMs.
 
 ## Expanding this list
 
