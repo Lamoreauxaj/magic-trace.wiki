@@ -18,10 +18,20 @@ tools/install-build-deps --ui
 ui/build
 ```
 
-3. Your site was generated in `ui/out/`. It's entirely self-contained and you can freely copy it out to a shared filesystem somewhere if you want to make it available to your whole company.
+3. The site was generated in `out/ui/ui/dist`. Rename `dist` to `ui`, and move it into shared filesystem somewhere if you want to make it available to your whole company.
 
 # Using it
 
-You need to point magic-trace at wherever you built that site. Do so by setting the environment variable `MAGIC_TRACE_PERFETTO_DIR=/path/to/out`. You'll know the path is right if it contains a folder called `ui`.
+You need to point magic-trace at wherever you built that site. Do so by setting the environment variable `MAGIC_TRACE_PERFETTO_DIR=/path/to/wherever/you/put/ui`. You'll know you did this right if the output of `ls -1 $MAGIC_TRACE_PERFETTO_DIR/ui` looks something like:
+
+```
+favicon.png
+index.html
+service_worker.js
+service_worker.js.map
+v25.0-f53c1d9ef
+```
+
+The hash may be different.
 
 Setting that environment unlocks a new command line argument: `-serve`, which you can use to change the port on which Perfetto is served.
