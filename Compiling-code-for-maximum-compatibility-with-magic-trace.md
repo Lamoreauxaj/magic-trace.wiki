@@ -1,4 +1,6 @@
-To maximize compatibility compatibility with magic-trace:
+Magic-trace relies on debug symbols to select a snapshot symbol and display file/line numbers on functions in traces.
+
+For compatible debug symbols:
 
 - Enable debug info (e.g. `gcc -g`, `go build -gcflags=-dwarflocationlists=true`)
 - Do not enable compressed debug info (e.g. `gcc -gz=zlib`, `go build -ldflags=-compressdwarf=true`). Go enables compressed debug info by default, so you should set `compressdwarf=false` if you want to use magic-trace.
