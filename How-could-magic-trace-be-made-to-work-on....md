@@ -1,6 +1,6 @@
 # AMD
 
-AMD chips don't have an equivalent to Intel PT. We'd love to add support as soon as they make one.
+AMD chips don't have an equivalent to Intel PT. We'd love to add support as soon as they make one. However you can run `magic-trace` with [sampling](./Sampling-backend).
 
 # ARM
 
