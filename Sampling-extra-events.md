@@ -1,5 +1,7 @@
 There are many other events that perf can sample and output and magic-trace now has support for some of these. They will show up on separate tracks under the trace as arrows.
 
-Now if you pass the `-events` flag, you can give a comma separated list of the following options: `branch-misses`, `cache-misses`. These are the same as the corresponding perf events (see `perf list`). However since these are sampled, magic-trace will not show you every single occurrence of these events, but rather every time a certain number of them occur (the period of the event). 
+Now if you pass the `-events` flag, you can give a comma separated list of the following options: `branch-misses`, `cache-misses`. These are the same as the corresponding perf events (see `perf list`). However since these are sampled, magic-trace will not show you every single occurrence of these events, but rather every time a certain number of them occur (period of the event) or sample every unit of time (frequency of the event). 
 
-You can also pass a sexp of the form `((period x) (name Cache_misses))` if you wish the change the period used. If you set this low, you may risk getting throttled by the cpu and dropping data or getting numerous trace errors.
+You can also pass a sexp of the form `((config (Period 5)) (name Cache_misses))` or `((config (Frequency 1000)) (name Cache_misses))` if you wish the change the period or frequency used. If you set this low, you may risk getting throttled by the cpu and dropping data or getting trace errors. From our testing, it may not even be apparent through perf that any samples were dropped. 
+
+When running with `-events`, magic-trace will no longer use the `--per-thread` flag on perf. This however means if a process switches CPU, you may end up with split traces with outdated data from the previous CPU. These traces are still usable, but they will have a large gap.
